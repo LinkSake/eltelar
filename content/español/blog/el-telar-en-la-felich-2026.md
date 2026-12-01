@@ -3,7 +3,7 @@ title: "El Telar en la FELICH 2026: Premio Estatal de Literatura Joven, firma de
 meta_title: "El Telar en la FELICH 2026: Premio Estatal de Literatura Joven, firma de libros, y conversatorios"
 description: "Del 24 de octubre al 1 de noviembre, en marco de la Feria Estatal del Libro de Chihuahua, varios integrantes de El Telar tuvieron espacios de intervención en distintos foros del evento multicultural."
 date: 2026-11-29T05:00:00Z
-image: "/images/blog/el-telar-en-la-felich-2026.jpg" // PENDIENTE
+image: "/images/blog/el-telar-en-la-felich-2026.jpg"
 categories: ["Eventos"]
 author: "El Telar"
 tags: ["PECH", "El oficio de las cosas", "Entre dos tierras", "Historias para ir por cigarros"]
